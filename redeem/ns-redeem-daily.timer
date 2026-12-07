@@ -1,0 +1,11 @@
+[Unit]
+Description=Report redeem automation status daily at 00:30 WIB
+
+[Timer]
+OnCalendar=*-*-* 00:30:00 Asia/Jakarta
+Persistent=true
+AccuracySec=5
+Unit=ns-redeem-daily.service
+
+[Install]
+WantedBy=timers.target

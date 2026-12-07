@@ -1,0 +1,11 @@
+[Unit]
+Description=Check redeem browser and watcher; notify on problems
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/apps/ns-redeem
+ExecStart=%h/apps/ns-redeem/.venv/bin/python %h/apps/ns-redeem/health_check.py
+UMask=0077
+CPUQuota=10%
+MemoryMax=96M
+TimeoutStartSec=45

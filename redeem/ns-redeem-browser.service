@@ -1,0 +1,19 @@
+[Unit]
+Description=Ninja Saga dedicated browser desktop
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/apps/ns-redeem
+ExecStart=%h/apps/ns-redeem/.venv/bin/python -u %h/apps/ns-redeem/server_browser.py
+Restart=on-failure
+RestartSec=10
+UMask=0077
+CPUQuota=75%
+MemoryHigh=1G
+MemoryMax=1400M
+KillMode=control-group
+TimeoutStopSec=25
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.runtime/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+/desktop-client/
+/extracted-encoded/
+/desktop-screen.png
+/level15-progress.jsonl
+/mission-log.csv

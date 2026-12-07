@@ -1,0 +1,3539 @@
+[
+  {
+    "id": "msn2",
+    "name": "Hardworking Student",
+    "level": 1,
+    "xp": 20,
+    "gold": 15,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_179",
+            "type": 1,
+            "hp": 10
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "f4f4ae7b69bfc038e402950b7c2699d5266baae93cf18d1d44dc31a3d307ea92",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn3",
+    "name": "Blacksmith's Request",
+    "level": 2,
+    "xp": 40,
+    "gold": 30,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_04",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "f50eae06cf0eb35c97f19c448b50d76d6dbb5026a2eccff6cad731bfb75626fc",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn13",
+    "name": "Confidential Document",
+    "level": 3,
+    "xp": 60,
+    "gold": 45,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_03",
+            "type": 4
+          }
+        ]
+      ],
+      "engage": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "sourceSha256": "3e3091b6c94419ce2e98a038af4f48aaa5bf9c0ca963ebe11760167768625bea",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn4",
+    "name": "Weaver's Request",
+    "level": 3,
+    "xp": 60,
+    "gold": 45,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_05",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "6920b6d263326fd146ffc97ff0c7b0bd1bfbee826a92af557af4834fb573d847",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn14",
+    "name": "Conflicts with the Samurai",
+    "level": 4,
+    "xp": 80,
+    "gold": 60,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_07",
+            "type": 2
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "a2edd69a50041e47c3d1ec4ce6f4ad6d05ab578178ee51008b0b8fb93804e43b",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn7",
+    "name": "Michi's Request",
+    "level": 4,
+    "xp": 70,
+    "gold": 60,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_08",
+            "type": 4
+          }
+        ]
+      ],
+      "engage": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "sourceSha256": "72a4eb16aff21a71ac4668cca31e5ab2d68189eff0c9b037cde1a5d499d5421f",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn149",
+    "name": "Ramen Delivery",
+    "level": 5,
+    "xp": 250,
+    "gold": 20,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_47",
+            "type": 4
+          }
+        ]
+      ],
+      "engage": {
+        "min": 3,
+        "max": 5
+      }
+    },
+    "sourceSha256": "9949b8ecea547151c9a9a5b25765dae5cebe4b1386f5190c490a93824a04812d",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn8",
+    "name": "Yuna's Request",
+    "level": 5,
+    "xp": 80,
+    "gold": 75,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_03",
+            "type": 4
+          }
+        ]
+      ],
+      "engage": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "sourceSha256": "1944067009b38e7ce7a41a5e8ffce5818df97e9fc6dccdc47725e271e4dcec56",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn15",
+    "name": "Find the Antidote",
+    "level": 6,
+    "xp": 150,
+    "gold": 90,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_08",
+            "type": 4
+          },
+          {
+            "id": "ene_08",
+            "type": 4
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "6cc1c224db2e9801ca2c5dbebdb9fd2105089c0827d666899f1b2d9434669454",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn9",
+    "name": "Grandmother's Gift",
+    "level": 6,
+    "xp": 150,
+    "gold": 90,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_09",
+            "type": 3
+          }
+        ]
+      ],
+      "engage": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "sourceSha256": "c0702263b803480d63bc916bc04c531d455dc55d8daedce5a754b50424426bef",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn10",
+    "name": "Fake Worshippers",
+    "level": 7,
+    "xp": 260,
+    "gold": 105,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_13",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_14",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_15",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "6ba5d9982643f6bd8502be258aa81c98caa74a83681fb3a0433d3f54f9af4be4",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn16",
+    "name": "Enemies for Interrogation",
+    "level": 7,
+    "xp": 260,
+    "gold": 105,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_04",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_04",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "9e88dc314e201a11ed5d946141bed6ca9bb96039ba7d5ad8eb526ed0a59caeff",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn12",
+    "name": "Attack from Ninja Pirates",
+    "level": 8,
+    "xp": 300,
+    "gold": 120,
+    "premium": false,
+    "requirements": {
+      "quests": [
+        "msn11"
+      ]
+    },
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_10",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_11",
+            "type": 2
+          }
+        ],
+        [
+          {
+            "id": "ene_12",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "85c6fccef897eb382f999296f0c0573022dec430fcfcc3391ffacf613714aa40",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn17",
+    "name": "The Mysterious Light",
+    "level": 8,
+    "xp": 300,
+    "gold": 120,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_13",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_14",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "5b446f1c2ca206545b2052d06bcff01141e9498f0c5dcb8e45bebbdf1164ae0a",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn18",
+    "name": "Protect Princess Takara",
+    "level": 9,
+    "xp": 320,
+    "gold": 135,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_19",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_20",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_21",
+            "type": 2
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "54dd8ecec09621e4429abc0c0ad2a6319125f62bd980730038c4fa195aa46da4",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn19",
+    "name": "The Desert Bandits",
+    "level": 9,
+    "xp": 320,
+    "gold": 135,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_18",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_16",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_17",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "7ced7c191570412484de5f4941fab1cb9f2eec38050b98e65e4160b88cacad76",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn150",
+    "name": "Research Partner",
+    "level": 10,
+    "xp": 320,
+    "gold": 280,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_28",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "c8f57f65f6ad85428e1a17ae5682b4ca5eb19367a442ea6ecc1b5198cbefb69c",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn28",
+    "name": "Escort the Merchant",
+    "level": 10,
+    "xp": 335,
+    "gold": 150,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_04",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_05",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_05",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "f5353f89470362b6ee2535d16c77a807d63fbf5b2fe15c909187a0302610463b",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn29",
+    "name": "Kusuma's Request",
+    "level": 10,
+    "xp": 335,
+    "gold": 150,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_47",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_51",
+            "type": 2
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "8498f0c0443c0b66e3636e308f9dab43d1dac4e7cf6014fdf1710a2552bd46d2",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn30",
+    "name": "Kage's Son",
+    "level": 11,
+    "xp": 350,
+    "gold": 165,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_20",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_21",
+            "type": 2
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "91c452ca233414ef25b9e3d9f85a6703772be17a9c873c40f52eb784d6845307",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn39",
+    "name": "Explosive Mines",
+    "level": 11,
+    "xp": 350,
+    "gold": 165,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_05",
+            "type": 3
+          }
+        ]
+      ],
+      "engage": {
+        "min": 1,
+        "max": 4
+      }
+    },
+    "sourceSha256": "b0a6978053dc79cab71db542077e66b0bc4f6fc81f3afa05aa9335c2d76294f9",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn31",
+    "name": "It's the Samurai Again",
+    "level": 12,
+    "xp": 370,
+    "gold": 180,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_07",
+            "type": 2
+          }
+        ],
+        [
+          {
+            "id": "ene_07",
+            "type": 2
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "55d620ce65be7849ed992bbb32fa3240aa831f2241a56965078a4fd72cb578c1",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn32",
+    "name": "Catch the Insurrectionists",
+    "level": 12,
+    "xp": 370,
+    "gold": 180,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_48",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_49",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "ac99287ef66a6dce526ce3f655938eb8709cc7c8e4dee77c6c1e796fd164c117",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn33",
+    "name": "Escaped Criminals",
+    "level": 13,
+    "xp": 400,
+    "gold": 195,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_20",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_21",
+            "type": 2
+          }
+        ],
+        [
+          {
+            "id": "ene_19",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "4b5860cc66df913ceff6a3218772bf893bf57d4186e3527e59923b49377bb4f8",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn34",
+    "name": "Assassinate the Ninja Spy Leader",
+    "level": 13,
+    "xp": 400,
+    "gold": 195,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_38",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_03",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_03",
+            "type": 4
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "f77c212653a22896a35651c69dc76b9a0cbada576f7fdb2bbc2ac5445bda36be",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn40",
+    "name": "Undead Marionette",
+    "level": 14,
+    "xp": 420,
+    "gold": 210,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_02",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_02",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "65bc7ad83e5d97ec1621d809294e1a63137faaffeb041e7e9b60d1a5df4476b6",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn41",
+    "name": "Arrest Desert Clawman",
+    "level": 14,
+    "xp": 420,
+    "gold": 210,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_06",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_16",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_17",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "cd4bd61c68f13584f970b01eb453c1957fc37712487837125428d417ff88ac10",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn151",
+    "name": "The Promise",
+    "level": 15,
+    "xp": 760,
+    "gold": 650,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_79",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_79",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "e7d923bbf24edb691dafe8c99d3fb6d73655471bb8a616b890089118de0c3427",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn42",
+    "name": "Kenta's Favor",
+    "level": 15,
+    "xp": 450,
+    "gold": 225,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_36",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_36",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_36",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_36",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "04ab1deda73d4255cea840c4afe34786f2000d98ff8d89062685ea856881aa83",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn43",
+    "name": "Sea Robbers are Back",
+    "level": 15,
+    "xp": 480,
+    "gold": 240,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_27",
+            "type": 2
+          }
+        ],
+        [
+          {
+            "id": "ene_26",
+            "type": 2
+          }
+        ],
+        [
+          {
+            "id": "ene_25",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "1d9c16310087ae496bd905135c990c27d0e5b8d84f568829e318b21a3723f48a",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn44",
+    "name": "Trouble from Hooligans",
+    "level": 16,
+    "xp": 450,
+    "gold": 225,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_47",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_51",
+            "type": 2
+          }
+        ],
+        [
+          {
+            "id": "ene_56",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_56",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "edff25345102c99bee9c797e03a210b11511fb02d88e620e590660e8b83ceb5f",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn45",
+    "name": "Rescue Action",
+    "level": 17,
+    "xp": 510,
+    "gold": 255,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_18",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_16",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_17",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "1fce1c29858122509558f8883fed6ec78cead03fcf67d924f5cb566bb1ed21b1",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn47",
+    "name": "Clear Main Artery",
+    "level": 17,
+    "xp": 540,
+    "gold": 255,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_04",
+            "type": 1
+          },
+          {
+            "id": "ene_05",
+            "type": 3
+          }
+        ]
+      ],
+      "engage": {
+        "min": 1,
+        "max": 4,
+        "size": [
+          2,
+          2
+        ]
+      }
+    },
+    "sourceSha256": "e3b17720af35f58f0d6ca202f596c649a5ffae5916dee0bb38fbc3f7263edc12",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn48",
+    "name": "Troublesome Water Ninja",
+    "level": 18,
+    "xp": 570,
+    "gold": 270,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_29",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_29",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_30",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "4c005e5aa2cdf73852daee2149a00c4959d16c0bf1f55cd88b0f207cd96c2976",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn53",
+    "name": "Assassination of Shin",
+    "level": 18,
+    "xp": 570,
+    "gold": 270,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_55",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "ae599e63046e263378e83d747383ea2f95be98f5d793a0688d4481501bf74dd1",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn49",
+    "name": "Threatening Soil Village",
+    "level": 19,
+    "xp": 600,
+    "gold": 285,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_54",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_52",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_53",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "1a6ec7bf4385c5cbdc29de4ed620d0c178bf0333d5fcb245463bbd6ef1b7f92c",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn152",
+    "name": "Pirates in Exile",
+    "level": 20,
+    "xp": 1300,
+    "gold": 1000,
+    "premium": false,
+    "requirements": null,
+    "grade": "C",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_26",
+            "type": 2
+          }
+        ],
+        [
+          {
+            "id": "ene_27",
+            "type": 2
+          }
+        ]
+      ]
+    },
+    "sourceSha256": "2d795901a53d761d57e71338addf7820f2876cec187e3e8fd80101ebac234aeb",
+    "completionService": "CharacterService.updateCharacter"
+  },
+  {
+    "id": "msn60",
+    "name": "Where are the Hooligans?",
+    "level": 20,
+    "xp": 624,
+    "gold": 240,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_51",
+                "type": 2
+              },
+              {
+                "id": "ene_56",
+                "type": 3
+              },
+              {
+                "id": "ene_51",
+                "type": 2
+              },
+              {
+                "id": "ene_56",
+                "type": 3
+              },
+              {
+                "id": "ene_47",
+                "type": 4
+              },
+              {
+                "id": "ene_56",
+                "type": 3
+              },
+              {
+                "id": "ene_56",
+                "type": 3
+              },
+              {
+                "id": "ene_60",
+                "type": 2
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5,
+            "size": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_51",
+                "type": 2
+              },
+              {
+                "id": "ene_56",
+                "type": 3
+              },
+              {
+                "id": "ene_47",
+                "type": 4
+              }
+            ],
+            [
+              {
+                "id": "ene_56",
+                "type": 3
+              },
+              {
+                "id": "ene_56",
+                "type": 3
+              },
+              {
+                "id": "ene_60",
+                "type": 2
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "fdc50e1326ec9b36f87219c304ce50009c39a8c7f74bd8d8f908a9d610421481"
+  },
+  {
+    "id": "msn61",
+    "name": "Night Rebellion",
+    "level": 21,
+    "xp": 620,
+    "gold": 252,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_48",
+                "type": 3
+              },
+              {
+                "id": "ene_49",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5,
+            "size": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_49",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_49",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_50",
+                "type": 5
+              },
+              {
+                "id": "ene_49",
+                "type": 1
+              },
+              {
+                "id": "ene_49",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "82114f39928734afcebebaa7ec0bc5db5de5eaeb63baa70005fcf8834b1a980d"
+  },
+  {
+    "id": "msn62",
+    "name": "Canine Tooth Collection",
+    "level": 22,
+    "xp": 710,
+    "gold": 264,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_69",
+            "type": 4
+          },
+          {
+            "id": "ene_69",
+            "type": 4
+          }
+        ]
+      ],
+      "collect": {
+        "target": 5,
+        "chance": 0.9
+      }
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "679fd2aead8e4179db4b63313e228cd0d2a91b5aea5ca613a064633d74e6e524"
+  },
+  {
+    "id": "msn63",
+    "name": "Phantom Ninja",
+    "level": 23,
+    "xp": 800,
+    "gold": 276,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_39",
+                "type": 5
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_39",
+                "type": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "1782947d49acc60d94c8141d401bbd8b60e000873bbd4c1acf8f323dbf9f4027"
+  },
+  {
+    "id": "msn65",
+    "name": "War with Samurai",
+    "level": 24,
+    "xp": 900,
+    "gold": 288,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          },
+          {
+            "id": "ene_46",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "fa2c0cc46f000f86519fe1359e05460f112351fb9ca2b5588adbcf2b19312d27"
+  },
+  {
+    "id": "msn68",
+    "name": "The Ninja Assassinates",
+    "level": 25,
+    "xp": 1020,
+    "gold": 300,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_03",
+                "type": 4
+              },
+              {
+                "id": "ene_09",
+                "type": 3
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_55",
+                "type": 5
+              },
+              {
+                "id": "ene_38",
+                "type": 5
+              },
+              {
+                "id": "ene_41",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "1e3876fce1522a153414c84fa5afd2c5ab33272376da4a6fff2f9c31a327aa13"
+  },
+  {
+    "id": "msn74",
+    "name": "Zuka's Request",
+    "level": 26,
+    "xp": 1150,
+    "gold": 312,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_36",
+                "type": 1
+              },
+              {
+                "id": "ene_36",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_64",
+                "type": 1,
+                "hp": 1720,
+                "speed": 34
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "a179d0dd954d434c140c83185a3d8087921779bd6f6a49d7ef844067dd20205d"
+  },
+  {
+    "id": "msn67",
+    "name": "Toxic Crisis",
+    "level": 27,
+    "xp": 1290,
+    "gold": 324,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_31",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_31",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_31",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_31",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_32",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_32",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "f77b6df75c6a73ea58edfa0b67c3f373d36b2fc0806d5891e72bbca42af03931"
+  },
+  {
+    "id": "msn72",
+    "name": "Medicine Research",
+    "level": 28,
+    "xp": 1450,
+    "gold": 336,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_62",
+                "type": 2
+              },
+              {
+                "id": "ene_72",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_62",
+                "type": 2
+              }
+            ],
+            [
+              {
+                "id": "ene_62",
+                "type": 2
+              }
+            ],
+            [
+              {
+                "id": "ene_72",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_72",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "cd1878298f43db15d7244d6a2f0d1c759486aab30da726e7f35951f5d11fc77e"
+  },
+  {
+    "id": "msn69",
+    "name": "Crazy Marionette",
+    "level": 29,
+    "xp": 1630,
+    "gold": 348,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_02",
+            "type": 5
+          },
+          {
+            "id": "ene_57",
+            "type": 5
+          },
+          {
+            "id": "ene_40",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "c322ad2034e79f4c0559c6fad3ef713bbf51c0998b7fad572484a69f0c822471"
+  },
+  {
+    "id": "msn73",
+    "name": "The Secret Package from Yuna",
+    "level": 30,
+    "xp": 1820,
+    "gold": 360,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_16",
+                "type": 3
+              },
+              {
+                "id": "ene_17",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_18",
+                "type": 5
+              },
+              {
+                "id": "ene_33",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_16",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_17",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "599945729579c727af69da700e44365e1b7869844fbfc440148fe7ab93199440"
+  },
+  {
+    "id": "msn75",
+    "name": "Help the Snow Village",
+    "level": 31,
+    "xp": 2040,
+    "gold": 360,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_36",
+                "type": 1
+              },
+              {
+                "id": "ene_36",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_58",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_58",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_72",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_72",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "02a35c2d567593bdaed4bfa387365aaf1e5f8509fa8bdc1f814874297365d9f8"
+  },
+  {
+    "id": "msn77",
+    "name": "The Skeletons",
+    "level": 32,
+    "xp": 2280,
+    "gold": 384,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_73",
+            "type": 1
+          },
+          {
+            "id": "ene_74",
+            "type": 1
+          }
+        ]
+      ],
+      "engage": {
+        "min": 3,
+        "max": 5
+      }
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "7cbf651bc0d5d542902862285580e6f02c2e51d45d18b4e7289055be51a9f2a8"
+  },
+  {
+    "id": "msn78",
+    "name": "Escaped Prisoner - Hanjiro",
+    "level": 33,
+    "xp": 2540,
+    "gold": 396,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_20",
+                "type": 1
+              },
+              {
+                "id": "ene_21",
+                "type": 2
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_75",
+                "type": 5
+              },
+              {
+                "id": "ene_21",
+                "type": 2
+              },
+              {
+                "id": "ene_20",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_20",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_21",
+                "type": 2
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "b32a09372e0641428d2da58f8c9feaf110d7bc065748d1394e01b461afc38cc6"
+  },
+  {
+    "id": "msn76",
+    "name": "Escort Kaiza",
+    "level": 34,
+    "xp": 2840,
+    "gold": 408,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_05",
+                "type": 3
+              },
+              {
+                "id": "ene_05",
+                "type": 3
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_26",
+                "type": 2
+              },
+              {
+                "id": "ene_27",
+                "type": 2
+              }
+            ],
+            [
+              {
+                "id": "ene_12",
+                "type": 1
+              },
+              {
+                "id": "ene_11",
+                "type": 2
+              },
+              {
+                "id": "ene_12",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "25d1bdb543adeb020856b4d7552f14c98e8766356413c82f872a80e4c5c1c3d8"
+  },
+  {
+    "id": "msn79",
+    "name": "Wind Village Defend",
+    "level": 35,
+    "xp": 3160,
+    "gold": 420,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_09",
+                "type": 3
+              },
+              {
+                "id": "ene_09",
+                "type": 3
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_43",
+                "type": 1
+              },
+              {
+                "id": "ene_44",
+                "type": 1
+              },
+              {
+                "id": "ene_44",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_44",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_44",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_44",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "54c18cf2202acdda08d14a467f2f763478f4f1c8de25180f1ad612deba085066"
+  },
+  {
+    "id": "msn81",
+    "name": "Urgent Request from Michi",
+    "level": 36,
+    "xp": 3520,
+    "gold": 432,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_08",
+            "type": 4
+          },
+          {
+            "id": "ene_08",
+            "type": 4
+          },
+          {
+            "id": "ene_08",
+            "type": 4
+          }
+        ]
+      ],
+      "engage": {
+        "min": 3,
+        "max": 5
+      }
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "efbf745d987d3bae57aa18338713d66b26c56a6e58c9c0ec9b4d134c0a8b4ac8"
+  },
+  {
+    "id": "msn80",
+    "name": "Violent Hooligans",
+    "level": 37,
+    "xp": 3910,
+    "gold": 444,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_56",
+            "type": 3
+          },
+          {
+            "id": "ene_56",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_56",
+            "type": 3
+          },
+          {
+            "id": "ene_56",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_56",
+            "type": 3
+          },
+          {
+            "id": "ene_56",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_76",
+            "type": 1
+          },
+          {
+            "id": "ene_56",
+            "type": 3
+          },
+          {
+            "id": "ene_56",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "57573e13e8efdabcd65818194f93e6762a50d14e3709fd9c46b013c150583d9e"
+  },
+  {
+    "id": "msn82",
+    "name": "Merchant Assassination",
+    "level": 38,
+    "xp": 4350,
+    "gold": 456,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_77",
+                "type": 5,
+                "hp": 1200
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_77",
+                "type": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "32be2907a5d40d6484f69ba56c8c1ec6facd3f56ae5526c1182002f436bbf7db"
+  },
+  {
+    "id": "msn83",
+    "name": "Mountain Bandits",
+    "level": 39,
+    "xp": 4600,
+    "gold": 468,
+    "premium": false,
+    "requirements": null,
+    "grade": "B",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_79",
+                "type": 3
+              },
+              {
+                "id": "ene_79",
+                "type": 3
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_78",
+                "type": 5
+              },
+              {
+                "id": "ene_79",
+                "type": 3
+              },
+              {
+                "id": "ene_79",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_79",
+                "type": 3
+              },
+              {
+                "id": "ene_79",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_79",
+                "type": 3
+              },
+              {
+                "id": "ene_79",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_79",
+                "type": 3
+              },
+              {
+                "id": "ene_79",
+                "type": 3
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "d822f2e5924d5bb1137d0d6229d35762c7e38d3ae79276f6c4425c256b1c3c7b"
+  },
+  {
+    "id": "msn138",
+    "name": "Concern of Norobi",
+    "level": 42,
+    "xp": 4870,
+    "gold": 1200,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_23",
+                "type": 1
+              },
+              {
+                "id": "ene_24",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_05",
+                "type": 3
+              },
+              {
+                "id": "ene_22",
+                "type": 5
+              },
+              {
+                "id": "ene_05",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_77",
+                "type": 5
+              },
+              {
+                "id": "ene_38",
+                "type": 5
+              },
+              {
+                "id": "ene_77",
+                "type": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "ecfc7deb1fb87d1002c3f3765c3c4ca88f23f1fe93fd666c9d6ad2e60249a25d"
+  },
+  {
+    "id": "msn139",
+    "name": "Request from the Rock Village",
+    "level": 44,
+    "xp": 6880,
+    "gold": 1400,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_32",
+            "type": 3
+          },
+          {
+            "id": "ene_54",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_52",
+            "type": 3
+          },
+          {
+            "id": "ene_31",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_32",
+            "type": 3
+          },
+          {
+            "id": "ene_53",
+            "type": 5
+          },
+          {
+            "id": "ene_52",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "ea225882e40c8090f317db9447b1cb186c81c0bb73245a8ff41d25cc9a627ae6"
+  },
+  {
+    "id": "msn140",
+    "name": "The Antique Vase",
+    "level": 46,
+    "xp": 7810,
+    "gold": 1600,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_48",
+                "type": 3
+              },
+              {
+                "id": "ene_49",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_50",
+                "type": 5
+              },
+              {
+                "id": "ene_48",
+                "type": 3
+              },
+              {
+                "id": "ene_49",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "018a87ec7d0839a1d0792bac0efcdd044d433e85ffe6741c0f1ea4cf257a7220"
+  },
+  {
+    "id": "msn141",
+    "name": "The Fire-Thunder Alliance",
+    "level": 48,
+    "xp": 8890,
+    "gold": 1800,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_79",
+                "type": 3
+              },
+              {
+                "id": "ene_79",
+                "type": 3
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_78",
+                "type": 5
+              }
+            ],
+            [
+              {
+                "id": "ene_92",
+                "type": 3
+              }
+            ],
+            [
+              {
+                "id": "ene_78",
+                "type": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "523989c092bed135230f3a2fcc26fcce902bf332c76a63f47466642c36daf061"
+  },
+  {
+    "id": "msn142",
+    "name": "The Mysterious Mist",
+    "level": 50,
+    "xp": 10160,
+    "gold": 2000,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_84",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_30",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_44",
+            "type": 1
+          },
+          {
+            "id": "ene_29",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_84",
+            "type": 1
+          },
+          {
+            "id": "ene_30",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_43",
+            "type": 1
+          },
+          {
+            "id": "ene_29",
+            "type": 3
+          },
+          {
+            "id": "ene_30",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "eaa6c59c5f3349a82cd7fa502f05c30f51b31e82e3469849c6b4052128b41288"
+  },
+  {
+    "id": "msn143",
+    "name": "Blacksmith's Trouble",
+    "level": 52,
+    "xp": 11630,
+    "gold": 2200,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_69",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_69",
+            "type": 4
+          },
+          {
+            "id": "ene_69",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_69",
+            "type": 4
+          },
+          {
+            "id": "ene_69",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_69",
+            "type": 4
+          },
+          {
+            "id": "ene_69",
+            "type": 4
+          },
+          {
+            "id": "ene_69",
+            "type": 4
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "5579bcf6cfc578ba708d8286d9f91d52b8f3d70ef1a85d136d0213f204419624"
+  },
+  {
+    "id": "msn144",
+    "name": "The Assassins' Plot",
+    "level": 54,
+    "xp": 13330,
+    "gold": 2400,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_09",
+                "type": 3
+              },
+              {
+                "id": "ene_09",
+                "type": 3
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_55",
+                "type": 5
+              },
+              {
+                "id": "ene_77",
+                "type": 5
+              },
+              {
+                "id": "ene_77",
+                "type": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "a2a40f11e2d27f64cd6a48be10dff4d1957583536cb05e0cd7e525bdd5edcb66"
+  },
+  {
+    "id": "msn148",
+    "name": "The Criminal Gathering",
+    "level": 56,
+    "xp": 15320,
+    "gold": 2600,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_20",
+                "type": 1
+              },
+              {
+                "id": "ene_21",
+                "type": 2
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5,
+            "size": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_06",
+                "type": 5
+              },
+              {
+                "id": "ene_16",
+                "type": 3
+              },
+              {
+                "id": "ene_17",
+                "type": 1
+              }
+            ],
+            [
+              {
+                "id": "ene_19",
+                "type": 5
+              },
+              {
+                "id": "ene_20",
+                "type": 1
+              },
+              {
+                "id": "ene_21",
+                "type": 2
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "d0155abd9d5a0b54db69707a7d982be3c2ab8887593c0986c7c66ea235ff7ba8"
+  },
+  {
+    "id": "msn147",
+    "name": "Kinjutsu: Marionette Control",
+    "level": 58,
+    "xp": 17620,
+    "gold": 2800,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_73",
+                "type": 1
+              },
+              {
+                "id": "ene_74",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 5
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_39",
+                "type": 1
+              },
+              {
+                "id": "ene_80",
+                "type": 5
+              },
+              {
+                "id": "ene_57",
+                "type": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "d536f66732e9b3934d1a193a095159d8b1a4ac796dd19c066312290b3c887c17"
+  },
+  {
+    "id": "msn214",
+    "name": "Fierce Cats Gone Wild",
+    "level": 60,
+    "xp": 18950,
+    "gold": 3000,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_36",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_28",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_28",
+            "type": 5
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "379db738156c1db869a7563be338d14be095a241a3b544a7ce2379dc2ba12028"
+  },
+  {
+    "id": "msn215",
+    "name": "Hunt the Rebel",
+    "level": 62,
+    "xp": 21470,
+    "gold": 3100,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_49",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_48",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_48",
+            "type": 3
+          },
+          {
+            "id": "ene_50",
+            "type": 5
+          },
+          {
+            "id": "ene_49",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "81060741930637537df3d7d031393a6c48d70c80b949aa8ded580cf8a3b60ef0"
+  },
+  {
+    "id": "msn216",
+    "name": "The Dessert Ronins",
+    "level": 64,
+    "xp": 24880,
+    "gold": 3200,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_108",
+            "type": 6
+          },
+          {
+            "id": "ene_107",
+            "type": 3
+          },
+          {
+            "id": "ene_109",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_107",
+            "type": 3
+          },
+          {
+            "id": "ene_109",
+            "type": 1
+          },
+          {
+            "id": "ene_107",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "10dbf823a09a07c21980b7ed0434b97c3faa92d1bbf2742c5ffe69404bfce83f"
+  },
+  {
+    "id": "msn217",
+    "name": "The Soil Intruders",
+    "level": 66,
+    "xp": 29410,
+    "gold": 3300,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_52",
+            "type": 3
+          },
+          {
+            "id": "ene_110",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_51",
+            "type": 2
+          },
+          {
+            "id": "ene_112",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_111",
+            "type": 6
+          },
+          {
+            "id": "ene_53",
+            "type": 5
+          },
+          {
+            "id": "ene_110",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "3c4da7e260c2759d2c5fb12cdb99ae8b97114d96e169522934dc55c2b1757b13"
+  },
+  {
+    "id": "msn218",
+    "name": "Fight back for the mining field!",
+    "level": 68,
+    "xp": 34760,
+    "gold": 3400,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_107",
+            "type": 3
+          },
+          {
+            "id": "ene_17",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_109",
+            "type": 1
+          },
+          {
+            "id": "ene_16",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_18",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_108",
+            "type": 6
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "2a29e769d5fdb9b834feba76f1553b94c4efc833001c8513e6dffb48d107e3c9"
+  },
+  {
+    "id": "msn219",
+    "name": "Save the temple!",
+    "level": 70,
+    "xp": 40290,
+    "gold": 3500,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_14",
+            "type": 1
+          },
+          {
+            "id": "ene_15",
+            "type": 1
+          },
+          {
+            "id": "ene_15",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_148",
+            "type": 4
+          },
+          {
+            "id": "ene_14",
+            "type": 1
+          },
+          {
+            "id": "ene_15",
+            "type": 1
+          }
+        ],
+        [
+          {
+            "id": "ene_13",
+            "type": 5
+          },
+          {
+            "id": "ene_149",
+            "type": 6
+          },
+          {
+            "id": "ene_14",
+            "type": 1
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "d69112ef924161084825bfaac2b4b69c23f015db005cc314b27ce8bb5722e517"
+  },
+  {
+    "id": "msn220",
+    "name": "Return the valuables",
+    "level": 72,
+    "xp": 46730,
+    "gold": 3600,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_78",
+            "type": 5
+          },
+          {
+            "id": "ene_79",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_79",
+            "type": 3
+          },
+          {
+            "id": "ene_78",
+            "type": 5
+          }
+        ],
+        [
+          {
+            "id": "ene_115",
+            "type": 2
+          },
+          {
+            "id": "ene_78",
+            "type": 5
+          },
+          {
+            "id": "ene_79",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "632dc8485bc4f26c159aca56400bf831026618fe32496875556720c8dbb006a8"
+  },
+  {
+    "id": "msn221",
+    "name": "Return the wrong delivery",
+    "level": 74,
+    "xp": 55180,
+    "gold": 3700,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_115",
+            "type": 2
+          },
+          {
+            "id": "ene_78",
+            "type": 5
+          },
+          {
+            "id": "ene_79",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_114",
+            "type": 6
+          },
+          {
+            "id": "ene_113",
+            "type": 3
+          },
+          {
+            "id": "ene_115",
+            "type": 2
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "f7ddb3fdc26513e57e9474467b39a135f7aab0e40af2e13870f4cfdc8b788089"
+  },
+  {
+    "id": "msn222",
+    "name": "Mystery Shadow",
+    "level": 76,
+    "xp": 65130,
+    "gold": 3800,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_138",
+            "type": 2
+          },
+          {
+            "id": "ene_139",
+            "type": 3
+          },
+          {
+            "id": "ene_112",
+            "type": 4
+          }
+        ],
+        [
+          {
+            "id": "ene_110",
+            "type": 1
+          },
+          {
+            "id": "ene_112",
+            "type": 4
+          },
+          {
+            "id": "ene_139",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_137",
+            "type": 6
+          },
+          {
+            "id": "ene_111",
+            "type": 6
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "70793823daba8698e92b8e320b6f7925959267417d2bd196c2797d22578f0ea4"
+  },
+  {
+    "id": "msn223",
+    "name": "The Legendary Weapon",
+    "level": 78,
+    "xp": 76840,
+    "gold": 3900,
+    "premium": false,
+    "requirements": null,
+    "grade": "A",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_133",
+            "type": 3
+          },
+          {
+            "id": "ene_32",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_132",
+            "type": 1
+          },
+          {
+            "id": "ene_31",
+            "type": 3
+          }
+        ],
+        [
+          {
+            "id": "ene_131",
+            "type": 6
+          },
+          {
+            "id": "ene_132",
+            "type": 1
+          },
+          {
+            "id": "ene_133",
+            "type": 3
+          }
+        ]
+      ]
+    },
+    "completionService": "CharacterService.updateCharacter",
+    "sourceSha256": "c25bfe1ed40db274e9e0d2d72eecb97b9763ee4f7533195e74792d447ae89bae"
+  },
+  {
+    "id": "msn274",
+    "name": "Stage 1",
+    "level": 80,
+    "xp": 82700,
+    "gold": 5000,
+    "premium": false,
+    "requirements": null,
+    "grade": "S",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_440",
+            "type": 1
+          },
+          {
+            "id": "ene_441",
+            "type": 1
+          },
+          {
+            "id": "ene_442",
+            "type": 1
+          },
+          {
+            "id": "ene_443",
+            "type": 1
+          },
+          {
+            "id": "ene_444",
+            "type": 1
+          }
+        ]
+      ],
+      "engage": {
+        "min": 1,
+        "max": 1,
+        "size": [
+          3,
+          3
+        ],
+        "unique": true
+      }
+    },
+    "completionService": "SLevelMission.finishMission",
+    "sourceSha256": "e6169b35e5bd1385517492503bc7d5c6b4b8c7bcb54cde3fe19c3e3d8cf54260"
+  },
+  {
+    "id": "msn275",
+    "name": "Stage 2",
+    "level": 81,
+    "xp": 88600,
+    "gold": 5300,
+    "premium": false,
+    "requirements": null,
+    "grade": "S",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_445",
+                "type": 1
+              },
+              {
+                "id": "ene_446",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 2,
+            "max": 2,
+            "size": [
+              3,
+              3
+            ],
+            "unique": false
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_447",
+                "type": 1
+              },
+              {
+                "id": "ene_445",
+                "type": 1
+              },
+              {
+                "id": "ene_446",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "SLevelMission.finishMission",
+    "sourceSha256": "52e899cdcc5369a10d41d89c8ef40e7a2154e9b494e690abcf48c5cc7d6110b3"
+  },
+  {
+    "id": "msn276",
+    "name": "Stage 3",
+    "level": 82,
+    "xp": 92580,
+    "gold": 5500,
+    "premium": false,
+    "requirements": null,
+    "grade": "S",
+    "battle": {
+      "encounters": [
+        [
+          {
+            "id": "ene_448",
+            "type": 1
+          },
+          {
+            "id": "ene_449",
+            "type": 1
+          },
+          {
+            "id": "ene_450",
+            "type": 1
+          }
+        ]
+      ],
+      "engage": {
+        "min": 3,
+        "max": 5,
+        "size": [
+          2,
+          3
+        ],
+        "unique": false
+      }
+    },
+    "completionService": "SLevelMission.finishMission",
+    "sourceSha256": "5d1225513532237e6e829d078943fbd9edbf029f1ca18af84cac91bcfd78093f"
+  },
+  {
+    "id": "msn277",
+    "name": "Stage 4",
+    "level": 83,
+    "xp": 95430,
+    "gold": 5600,
+    "premium": false,
+    "requirements": null,
+    "grade": "S",
+    "battle": {
+      "routes": [
+        {
+          "stages": [
+            {
+              "encounters": [
+                [
+                  {
+                    "id": "ene_451",
+                    "type": 1
+                  },
+                  {
+                    "id": "ene_452",
+                    "type": 1
+                  },
+                  {
+                    "id": "ene_453",
+                    "type": 1
+                  }
+                ]
+              ],
+              "engage": {
+                "min": 3,
+                "max": 3,
+                "size": [
+                  3,
+                  3
+                ],
+                "unique": false
+              }
+            },
+            {
+              "encounters": [
+                [
+                  {
+                    "id": "ene_454",
+                    "type": 1
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "stages": [
+            {
+              "encounters": [
+                [
+                  {
+                    "id": "ene_451",
+                    "type": 1
+                  },
+                  {
+                    "id": "ene_452",
+                    "type": 1
+                  },
+                  {
+                    "id": "ene_453",
+                    "type": 1
+                  }
+                ]
+              ],
+              "engage": {
+                "min": 2,
+                "max": 2,
+                "size": [
+                  3,
+                  3
+                ],
+                "unique": false
+              }
+            },
+            {
+              "encounters": [
+                [
+                  {
+                    "id": "ene_454",
+                    "type": 1
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "stages": [
+            {
+              "encounters": [
+                [
+                  {
+                    "id": "ene_451",
+                    "type": 1
+                  },
+                  {
+                    "id": "ene_452",
+                    "type": 1
+                  },
+                  {
+                    "id": "ene_453",
+                    "type": 1
+                  }
+                ]
+              ],
+              "engage": {
+                "min": 4,
+                "max": 4,
+                "size": [
+                  3,
+                  3
+                ],
+                "unique": false
+              }
+            },
+            {
+              "encounters": [
+                [
+                  {
+                    "id": "ene_454",
+                    "type": 1
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "completionService": "SLevelMission.finishMission",
+    "sourceSha256": "bff01ce9cfbc4057b58b4696aaf392c08168c75f497a5a643985ac3601deb676"
+  },
+  {
+    "id": "msn278",
+    "name": "Stage 5",
+    "level": 84,
+    "xp": 100000,
+    "gold": 5900,
+    "premium": false,
+    "requirements": null,
+    "grade": "S",
+    "battle": {
+      "stages": [
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_456",
+                "type": 1
+              },
+              {
+                "id": "ene_457",
+                "type": 1
+              },
+              {
+                "id": "ene_458",
+                "type": 1
+              }
+            ]
+          ],
+          "engage": {
+            "min": 3,
+            "max": 3,
+            "size": [
+              3,
+              3
+            ],
+            "unique": false
+          }
+        },
+        {
+          "encounters": [
+            [
+              {
+                "id": "ene_459",
+                "type": 1
+              },
+              {
+                "id": "ene_458",
+                "type": 1
+              },
+              {
+                "id": "ene_456",
+                "type": 1
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "completionService": "SLevelMission.finishMission",
+    "sourceSha256": "34b30f11301d298899e24c480c6d79e0256b414440e00e9f341a18f97bf7d4b9"
+  }
+]
